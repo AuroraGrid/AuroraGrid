@@ -13,10 +13,10 @@ KAHRELUM is an evidence-to-decision system for forecasting, AI evaluation, resea
 
 ## Professional background
 
-Hasan Raza Kazmi began his telecommunications retail career in April 2010. His telecommunications experience includes two separate employers:
+Hasan Raza Kazmi began his telecommunications retail career in April 2009 and continued through December 2015 (six years and eight months). His telecommunications experience includes two separate employers:
 
-- **AT&T Portables** — telecommunications retail experience.
-- **AT&T Wireless Outlet** — store management and technical account management.
+- **AT&T Wireless Outlet** (April 2009–April 2010) — store management and technical account operations.
+- **AT&T Portables** (April 2010–December 2015) — retail operations, sales coaching, district-wide employee training and multi-store performance improvement.
 
 Across these roles, his responsibilities included store management, technical account management, district-wide employee training, sales performance and multi-store operations. District-wide responsibilities were not a formal District Manager title.
 
