@@ -11,6 +11,19 @@
 
 KAHRELUM is an evidence-to-decision system for forecasting, AI evaluation, research assurance, and decision support. It separates documented facts from inference, preserves uncertainty, challenges conclusions before action, and keeps an auditable record of what was known and unresolved.
 
+## Professional background
+
+Hasan Raza Kazmi began his telecommunications retail career in April 2010. His telecommunications experience includes two separate employers:
+
+- **AT&T Portables** — telecommunications retail experience.
+- **AT&T Wireless Outlet** — store management and technical account management.
+
+Across these roles, his responsibilities included store management, technical account management, district-wide employee training, sales performance and multi-store operations. District-wide responsibilities were not a formal District Manager title.
+
+Hasan has worked as an independent writer since 2011. His professional background includes sports content, editing and digital marketing at The Athletes Hub (2019–2022), and co-hosting IDP Cover Zero during the 2022 NFL season. He founded KAHRELUM in October 2024.
+
+The timeline is founder-reported. A [GoingFor2 publisher listing for Episode 9](https://www.youtube.com/watch?v=1_T-aYA9nGI), released November 6, 2022, identifies Jordan and Hasan as the speakers. Hasan identifies this as one of his appearances. The listing independently documents a specific media appearance using his first name, but does not independently establish his surname or full employment and co-hosting history.
+
 ## Start here
 
 1. [Professional portfolio](https://github.com/AuroraGrid/kahrelum-os/blob/main/PROFESSIONAL_PORTFOLIO.md) — selected research examples, methods, results, contributions, and limitations
