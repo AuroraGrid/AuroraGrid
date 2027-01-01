@@ -17,9 +17,10 @@ KAHRELUM is an evidence-to-decision system for forecasting, AI evaluation, resea
 2. [KAHRELUM OS](https://github.com/AuroraGrid/kahrelum-os) — canonical public architecture, evidence, release records, and current operating system
 3. [KAHRELUM pilot](https://kahrelum.com/pilot) — current commercial entry point ($750 Fit Check / $2,500 Founding Pilot)
 4. [KAHRELUM sample](https://kahrelum.com/sample) — synthetic example of the deliverable format
-5. [RECORD LOCK](https://github.com/AuroraGrid/record-lock) — evidence verification and controlled publication
-6. [AI Red-Team Dashboard](https://github.com/AuroraGrid/ai-red-team-dashboard) — authorized model-behavior testing and evaluation
-7. [Intel Tripwire](https://github.com/AuroraGrid/intel-tripwire) — staged operating-picture and source-health system
+5. [Evidence Commons](https://github.com/AuroraGrid/evidence-commons) — free local fictional decision-review demonstrator (Apache-2.0 core)
+6. [RECORD LOCK](https://github.com/AuroraGrid/record-lock) — evidence verification and controlled publication
+7. [AI Red-Team Dashboard](https://github.com/AuroraGrid/ai-red-team-dashboard) — authorized model-behavior testing and evaluation
+8. [Intel Tripwire](https://github.com/AuroraGrid/intel-tripwire) — staged operating-picture and source-health system
 
 ## Current release
 
